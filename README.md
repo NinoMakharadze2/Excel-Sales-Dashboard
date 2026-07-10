@@ -49,7 +49,8 @@ The dataset includes:
 
 ## Dashboard Preview
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0bd0d794-7b04-45be-8d82-34df1b6dead6" />
+<img width="1512" height="631" alt="image" src="https://github.com/user-attachments/assets/505f3c6c-99a7-4ab8-ae46-320181227946" />
+<img width="1542" height="636" alt="image" src="https://github.com/user-attachments/assets/52d1db9e-52ba-4233-be87-c7ca986023ac" />
 
 
 ## Author
